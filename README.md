@@ -1,4 +1,20 @@
-# CatchUp
+# CatchUp (Catch up)
+
+## Overview
+CatchUp is a web application designed to facilitate real-time communication and collaboration among users. It provides features such as instant messaging, file sharing, and video conferencing to help users stay connected and work together effectively.
+
+
+## Features
+-Fetches news articles from NewsAPI.org.
+-Implements Material design for a modern and responsive UI.
+-Illustrates HTTP requests and data handling in Angular.
+-Includes i18n support for english and spanish languages.
+-Applies Domain Driven Design (DDD) principles for better code organization and maintainability.
+-Implements state management using Angular signals for efficient data flow and reactivity.
+
+## User Stories   
+Teh user stories we can found in the []
+
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
 
