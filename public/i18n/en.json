@@ -1,0 +1,15 @@
+{
+  "app": {
+    "title": "Catch up News "
+  },
+  "Sources": {
+    "title": "New sources",
+
+  },
+  "articles": {
+    "title": "Top Headlines"
+  },
+  "article": {
+    "read-more": "Read more"
+  }
+}
