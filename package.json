@@ -1,8 +1,9 @@
 {
   "name": "catch-up",
   "version": "1.0.0",
-  "description": "An Angular project",
-  "author": "Your Name",
+  "description": "News application for catching up with the latest news",
+  "author": "Open source apliccation development team",
+  "license": "MIT",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
